@@ -228,7 +228,7 @@ zero-shot figure, and the next layer explains why.
 
 The stage-wise passes of the fixed run isolate a single point of collapse.
 
-![Stage-wise passes](afig/a1_stage_en.png)
+![Stage-wise passes](figures/a1_stage_en.png)
 
 *Figure 1. (a) Episodes passing each stage. (b) Conditional pass rate with the
 denominator restricted to the previous stage. Only S5→S6 falls to about an
@@ -249,7 +249,7 @@ grasped the bowl and only 17 lifted it. 168 failed here first.
 Lifting requires a z-axis rise command. The z axis of the training data
 explains the rest.
 
-![Action distribution](afig/a2_action_en.png)
+![Action distribution](figures/a2_action_en.png)
 
 *Figure 2. (a) Fraction of frames that are exactly zero, per axis. (b) Median
 action magnitude in 256-bin units. (c) Success under two criteria.*
